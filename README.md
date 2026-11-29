@@ -28,9 +28,9 @@
     <td width="55%" valign="middle">
 
 - 💻 I build real-world web applications from scratch with clean code
-- 🔭 Currently working on **YOUR CURRENT PROJECT**
-- 🌱 Currently learning **YOUR NEW TECH**
-- 📫 Reach me at: **your.email@example.com**
+- 🔭 Currently working on **billing pos**
+- 🌱 Currently learning **postgresql react.js node.js express.js**
+- 📫 Reach me at: **sreeramchandran2702@gmail.com**
 
     </td>
     <td width="45%" align="center" valign="middle">
