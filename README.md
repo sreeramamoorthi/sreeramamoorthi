@@ -64,7 +64,11 @@
 **Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman,vercel,netlify,render" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Webuzo-Hosting-00A4E4?style=for-the-badge&logo=server&logoColor=white" alt="Webuzo" />
 </p>
 
 ---
@@ -76,7 +80,44 @@
 | 01 | **MNR Store** | Responsive e-commerce site with Login, Signup, Home, Cart and About pages, plus form validation | HTML, CSS, JavaScript | [🔴 Live](https://mnrshopping.netlify.app/) |
 | 02 | **Game World 360** | Gaming showcase site with game listings, categories and a modern responsive UI | HTML, CSS, Bootstrap | [🔴 Live](https://gameworld360.netlify.app/) |
 | 03 | **MNR Groceries** | Quick-commerce grocery site with product browsing, search, cart and category filters | HTML, CSS, React.js, Bootstrap | [🔴 Live](https://mnrgroceries.netlify.app/) |
-| 04 | **Student Management System** | Full CRUD app with REST APIs tested in Postman, layered architecture, exception handling and validations | Java, Spring Boot, MySQL | [📂 Repo](https://github.com/sreeramamoorthi/REPO_NAME) |
+| 04 | **Institute Management System** | Secure REST API backend with JWT authentication and full CRUD for students, departments, courses and teachers, built on layered architecture | Java 21, Spring Boot, Spring Security, JWT, MySQL | [📂 Repo](https://github.com/sreeramamoorthi/REPO_NAME) |
+
+<details>
+<summary><b>🏫 Institute Management System: Backend Details</b></summary>
+
+<br>
+
+**Highlights**
+- Layered architecture: Controller → Service → Repository → Entity
+- JWT authentication with BCrypt password hashing and stateless sessions
+- DTOs with Jakarta Bean Validation on every request
+- Global exception handling with proper HTTP status codes (400, 401, 403, 404, 409, 500)
+- Consistent JSON response wrapper for success and error responses
+- CORS configured for the React frontend
+- All endpoints tested with Postman
+
+**Modules**
+- Authentication (register and login)
+- Student Management
+- Departments
+- Courses (linked to departments)
+- Teachers / Staff (linked to departments)
+
+**API Endpoints**
+
+| Module | Base Path | Operations |
+|--------|-----------|------------|
+| Auth | `/api/v1/auth` | `POST /register`, `POST /login` |
+| Students | `/api/v1/students` | Create, get all, get by id, search, filter by course/department, update, delete |
+| Departments | `/api/v1/departments` | Create, get all, get by id, update, delete |
+| Courses | `/api/v1/courses` | Create, get all, get by id, filter by department, update, delete |
+| Teachers | `/api/v1/teachers` | Create, get all, get by id, filter by department, update, delete |
+
+**Tech:** Java 21, Spring Boot 4, Spring Data JPA, Hibernate, Spring Security, JWT (jjwt), MySQL 8, Maven, Postman
+
+**Coming next:** Batches and Sections, Timetable, Attendance, Exams and Marks, Fees and Payments, Reports and Dashboard, Student Portal
+
+</details>
 
 ---
 
