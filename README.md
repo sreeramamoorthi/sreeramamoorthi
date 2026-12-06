@@ -80,7 +80,7 @@
 | 01 | **MNR Store** | Responsive e-commerce site with Login, Signup, Home, Cart and About pages, plus form validation | HTML, CSS, JavaScript | [🔴 Live](https://mnrshopping.netlify.app/) |
 | 02 | **Game World 360** | Gaming showcase site with game listings, categories and a modern responsive UI | HTML, CSS, Bootstrap | [🔴 Live](https://gameworld360.netlify.app/) |
 | 03 | **MNR Groceries** | Quick-commerce grocery site with product browsing, search, cart and category filters | HTML, CSS, React.js, Bootstrap | [🔴 Live](https://mnrgroceries.netlify.app/) |
-| 04 | **Institute Management System** | Secure REST API backend with JWT authentication and full CRUD for students, departments, courses and teachers, built on layered architecture | Java 21, Spring Boot, Spring Security, JWT, MySQL | [📂 Repo](https://github.com/sreeramamoorthi/REPO_NAME) |
+| 04 | **Institute Management System** | Secure REST API backend with JWT authentication and full CRUD for students, departments, courses and teachers, built on layered architecture | Java 21, Spring Boot, Spring Security, JWT, MySQL | [📂 Repo](https://github.com/sreeramamoorthi/InstituteManagementSystemApplication) |
 
 <details>
 <summary><b>🏫 Institute Management System: Backend Details</b></summary>
@@ -124,8 +124,14 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sreeramamoorthi&show_icons=true&theme=radical&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreeramamoorthi&layout=compact&theme=radical&hide_border=true" />
+  <img src="https://img.shields.io/github/followers/sreeramamoorthi?label=Followers&style=for-the-badge&color=36BCF7" alt="followers" />
+  <img src="https://img.shields.io/github/stars/sreeramamoorthi?label=Stars&style=for-the-badge&color=36BCF7" alt="stars" />
+  <img src="https://img.shields.io/badge/Public%20Repos-View-36BCF7?style=for-the-badge&logo=github&logoColor=white" alt="repos" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=sreeramamoorthi&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sreeramamoorthi&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
 </p>
 
 ---
@@ -135,7 +141,7 @@
 <p align="center">
   <a href="https://sreeramamoorthi.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=netlify&logoColor=white" /></a>
   <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:sreeramchandran2702@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
