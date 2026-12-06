@@ -124,14 +124,13 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/sreeramamoorthi?label=Followers&style=for-the-badge&color=36BCF7" alt="followers" />
-  <img src="https://img.shields.io/github/stars/sreeramamoorthi?label=Stars&style=for-the-badge&color=36BCF7" alt="stars" />
-  <img src="https://img.shields.io/badge/Public%20Repos-View-36BCF7?style=for-the-badge&logo=github&logoColor=white" alt="repos" />
+  <img src="https://raw.githubusercontent.com/sreeramamoorthi/sreeramamoorthi/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="49%" />
+  <img src="https://raw.githubusercontent.com/sreeramamoorthi/sreeramamoorthi/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=sreeramamoorthi&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sreeramamoorthi&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
+  <img src="https://raw.githubusercontent.com/sreeramamoorthi/sreeramamoorthi/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages by repo" width="49%" />
+  <img src="https://raw.githubusercontent.com/sreeramamoorthi/sreeramamoorthi/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commit" width="49%" />
 </p>
 
 ---
@@ -142,10 +141,6 @@
   <a href="https://sreeramamoorthi.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=netlify&logoColor=white" /></a>
   <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:sreeramchandran2702@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <sub>Illustration by <a href="https://storyset.com/illustration/code-typing/amico">Storyset</a></sub>
 </p>
 
 <p align="center">
